@@ -1,0 +1,7 @@
+Pregunta del usuario:
+{user_question}
+
+Contexto recuperado:
+{retrieved_context}
+
+Respondé la pregunta usando únicamente el contexto recuperado.

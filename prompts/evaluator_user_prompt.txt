@@ -1,0 +1,10 @@
+Pregunta del usuario:
+{user_question}
+
+Respuesta generada:
+{system_answer}
+
+Fragmentos recuperados:
+{chunks_related}
+
+Evaluá la calidad de esta respuesta y devolvé el JSON solicitado.

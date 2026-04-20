@@ -1,0 +1,2 @@
+# Sin dependencias externas obligatorias.
+# Proyecto compatible con Python 3.14 usando librería estándar.

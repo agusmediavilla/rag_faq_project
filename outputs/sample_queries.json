@@ -1,0 +1,56 @@
+[
+  {
+    "user_question": "How can an employee reset a forgotten password?",
+    "system_answer": "If an employee forgets a password, the employee should select the “Forgot password” link on the login page. In that case, the employee should wait a few minutes and try again or ask an administrator for assistance. The system asks for the email address registered in the platform and sends a password reset email.",
+    "chunks_related": [
+      {
+        "chunk_id": 5,
+        "text": "corporate authentication flow. Employees must never share credentials with coworkers. Shared access creates audit problems and can expose personal information. should first review the spam or junk folder, then verify that the email address was entered correctly, and finally contact internal support or the company HR administrator. Support should confirm whether the employee account exists and whether the user is active before escalating the issue. Repeated failed login attempts can temporarily lock the account. In that case, the employee should wait a few minutes and try again or ask an administrator for assistance."
+      },
+      {
+        "chunk_id": 4,
+        "text": "If an employee forgets a password, the employee should select the “Forgot password” link on the login page. The system asks for the email address registered in the platform and sends a password reset email. The reset link expires after a limited time for security reasons. If the employee does not receive the email within a few minutes, the employee should first review the spam or junk folder, then verify that the email address was entered correctly, and finally contact"
+      },
+      {
+        "chunk_id": 6,
+        "text": "account. In that case, the employee should wait a few minutes and try again or ask an administrator for assistance. Administrators can create, deactivate, and reactivate employee accounts. A deactivated account cannot log in and cannot complete tasks until access is restored. Deactivation should be used when an employee leaves the company, goes on long leave, or should temporarily lose system access. Reactivation restores access using the existing employee profile, unless the organization has a separate policy requiring a new account. Administrators should review roles and permissions during reactivation to ensure the user only sees the correct modules."
+      }
+    ]
+  },
+  {
+    "user_question": "What should support check if a payroll document is missing?",
+    "system_answer": "If a document is missing, the support team should confirm the payroll publication date, the employee’s payroll eligibility, and the document visibility settings. If an employee says an approval is delayed, the support team should check whether the request is still pending, whether the approver is active, and whether Support should confirm which report was opened, what filters were applied, and whether the user is allowed to see the requested scope.",
+    "chunks_related": [
+      {
+        "chunk_id": 21,
+        "text": "occurred. In some cases, notifications are batched or delayed by background jobs, so a short waiting period may be expected. Reports and dashboards depend on permissions. Managers may see headcount, absence, turnover, or completion metrics for their teams, while HR may see organization-wide reporting. If a report appears empty, the issue may be caused by filters, date ranges, permissions, or delayed data refresh. Support should confirm which report was opened, what filters were applied, and whether the user is allowed to see the requested scope."
+      },
+      {
+        "chunk_id": 11,
+        "text": "Managers approve or reject leave requests from the approvals dashboard. They should verify dates, team coverage, policy limits, and any mandatory documentation. If information is missing, the manager can reject the request with a note explaining the reason. Managers should not approve requests that violate company policy unless HR has already provided an exception. If an employee says an approval is delayed, the support team should check whether the request is still pending, whether the approver is active, and whether"
+      },
+      {
+        "chunk_id": 13,
+        "text": "Payroll documents such as payslips, annual tax statements, or payment summaries are available in the payroll or documents section, depending on the organization’s configuration. Employees can open or download these files after payroll is published. If a document is missing, the support team should confirm the payroll publication date, the employee’s payroll eligibility, and the document visibility settings. If payroll has not yet been published for the relevant period, the document will not appear. If only one employee is affected,"
+      }
+    ]
+  },
+  {
+    "user_question": "Why might a leave approval be delayed?",
+    "system_answer": "If an employee says an approval is delayed, the support team should check whether the request is still pending, whether the approver is active, and whether If a user says that a profile update did not save, support should check for validation errors, required fields, approval status, and any integration issues with downstream payroll or directory systems. Outside the enrollment window, changes may be restricted unless the employee experienced a qualifying life event, such as marriage, birth, or another policy-defined change.",
+    "chunks_related": [
+      {
+        "chunk_id": 11,
+        "text": "Managers approve or reject leave requests from the approvals dashboard. They should verify dates, team coverage, policy limits, and any mandatory documentation. If information is missing, the manager can reject the request with a note explaining the reason. Managers should not approve requests that violate company policy unless HR has already provided an exception. If an employee says an approval is delayed, the support team should check whether the request is still pending, whether the approver is active, and whether"
+      },
+      {
+        "chunk_id": 16,
+        "text": "appear. If only one employee is affected, support should check whether that employee is assigned to the correct payroll group. becomes active. If a user says that a profile update did not save, support should check for validation errors, required fields, approval status, and any integration issues with downstream payroll or directory systems."
+      },
+      {
+        "chunk_id": 19,
+        "text": "should review which tasks remain open, who owns each task, and whether any prerequisite task is blocking the next step. Benefits enrollment is often limited to a specific enrollment window. During that period, eligible employees can review available plans, compare coverage, select options, and confirm dependents. Outside the enrollment window, changes may be restricted unless the employee experienced a qualifying life event, such as marriage, birth, or another policy-defined change. If an employee cannot edit benefit selections, support should verify whether the enrollment window is open, whether the user is eligible, and whether the plan configuration has been published."
+      }
+    ]
+  }
+]
